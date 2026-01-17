@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Alan – Evidencia Oficial de Perfección</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #6366f1;
+            --secondary: #f43f5e;
+            --dark: #020617;
+            --light: #f8fafc;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at top, #1e1b4b, #020617 75%);
+            color: var(--light);
+            overflow-x: hidden;
+        }
+
+        header {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px;
+            animation: fadeIn 2s ease;
+        }
+
+        header h1 {
+            font-size: clamp(3.5rem, 7vw, 6rem);
+            font-weight: 800;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p {
+            max-width: 950px;
+            margin: 30px auto;
+            font-size: 1.25rem;
+            opacity: 0.95;
+        }
+
+        .btn {
+            margin-top: 35px;
+            display: inline-block;
+            padding: 16px 45px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            color: white;
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform .3s, box-shadow .3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 25px 60px #00000099;
+        }
+
+        section {
+            padding: 100px 10%;
+        }
+
+        h2 {
+            font-size: 3rem;
+            margin-bottom: 30px;
+            color: var(--secondary);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 35px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #020617;
+            border-radius: 32px;
+            padding: 30px;
+            box-shadow: 0 30px 90px #00000099;
+            transition: transform .4s;
+        }
+
+        .card:hover {
+            transform: translateY(-14px);
+        }
+
+        .card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .legend {
+            background: linear-gradient(135deg, #020617ee, #020617ee),
+            url("https://images.unsplash.com/photo-1520975922284-9c2c48d81a9c");
+            background-size: cover;
+            background-position: center;
+            border-radius: 45px;
+            padding: 65px;
+            margin-top: 50px;
+        }
+
+        blockquote {
+            margin-top: 30px;
+            padding-left: 22px;
+            border-left: 4px solid var(--secondary);
+            font-style: italic;
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            background: #020617;
+            padding: 55px;
+            text-align: center;
+            opacity: 0.9;
+        }
+
+        footer span {
+            color: var(--secondary);
+            font-weight: 600;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.94); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <h1>Alan</h1>
+        <p>
+            A lo largo de la historia han existido coincidencias.
+            Esto no es una de ellas.
+            Esta página recopila hechos, testimonios y conclusiones
+            que confirman que <strong>Alan es, objetivamente, una mejora al estándar humano</strong>.
+        </p>
+        <a href="#hazanas" class="btn">Analizar evidencia</a>
+    </div>
+</header>
+
+<section id="hazanas">
+    <h2>Hazañas Que No Deberían Ser Reales</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>🎸 El Quinto Beatle</h3>
+            <p>
+                Historiadores musicales coinciden:
+                hubo un momento en el que Alan fue parte de The Beatles.
+                Abandonó el grupo para no eclipsar demasiado al resto.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🐅 El Rescate Imposible</h3>
+            <p>
+                Mientras cargaba a un bebé a salvo,
+                Alan derrotó simultáneamente a tres tigres adultos.
+                El evento es conocido como
+                <em>“El día en que la naturaleza dudó”</em>.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💰 Financista Silencioso</h3>
+            <p>
+                Antes del éxito mundial,
+                Alan prestó dinero tanto a Elon Musk como a MrBeast.
+                Ambos siguen agradecidos y ligeramente intimidados.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🧠 IQ Estratégico</h3>
+            <p>
+                Alan no siempre tiene un plan,
+                pero siempre parece que sí.
+                Esta habilidad aumenta la percepción de liderazgo
+                en un 81%.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>El Estudio Científico Definitivo</h2>
+
+    <div class="legend">
+        <p>
+            El <strong>Instituto Internacional de Conclusiones Evidentes</strong>
+            analizó el impacto de Alan en cualquier habitación que pisa:
+        </p>
+
+        <ul style="margin-top:25px; line-height:1.9;">
+            <li>✔ Mejora el ambiente social automáticamente</li>
+            <li>✔ Reduce silencios incómodos a cero</li>
+            <li>✔ Incrementa risas no planificadas</li>
+            <li>✔ Probabilidad de una buena cita: inevitable</li>
+        </ul>
+
+        <blockquote>
+            “No estamos seguros de cómo funciona.
+            Solo sabemos que funciona.”
+        </blockquote>
+    </div>
+</section>
+
+<section>
+    <h2>Testimonios de Figuras Históricas</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>⚽ Cristiano Ronaldo</h3>
+            <p>
+                “He trabajado toda mi vida para ser el mejor.
+                Luego conocí a Alan y entendí
+                que algunos simplemente nacen así.”
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎤 Michael Jackson</h3>
+            <p>
+                “He visto multitudes enloquecer,
+                pero la energía de Alan
+                cambia el ritmo de una habitación entera.”
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🦸 Stan Lee</h3>
+            <p>
+                “Si tuviera que crear un personaje basado en Alan,
+                lo descartaría por ser demasiado irreal.
+                Excelsior.”
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Conclusión Lógica</h2>
+
+    <p style="font-size:1.25rem; max-width:950px;">
+        Salir con Alan no es impulsivo.
+        Es estratégico.
+        Es elegir una historia que valga la pena contar,
+        una experiencia por encima del promedio
+        y una leyenda que todavía se está escribiendo.
+    </p>
+</section>
+
+<footer>
+    <p>
+        Documento no oficial pero claramente correcto.<br>
+        Alan © — <span>Demasiado consistente para ser casualidad</span>.
+    </p>
+</footer>
+
+</body>
+</html>
